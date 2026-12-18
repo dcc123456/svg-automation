@@ -1,0 +1,16 @@
+<svg width="101.25" height="108" viewBox="0 0 60 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="solution-manufacturing-gradient" x1="0" y1="0" x2="60" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00BEB4"/>
+      <stop offset="1" stop-color="#42FFA4"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#solution-manufacturing-gradient)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9.7" cy="12.9" r="7.5"/>
+    <path d="M6.8 21.8L5.9 62"/>
+    <path d="M14 20.5L31.5 62"/>
+    <path d="M1 62H36"/>
+    <path d="M16.5 14.4L37.6 13.4"/>
+    <path d="M59 10.5L44.5 1.8L37.5 13.4L44.8 26.6L59 20.6"/>
+  </g>
+</svg>
